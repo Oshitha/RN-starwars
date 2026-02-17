@@ -2,6 +2,7 @@
 
 # EAS Builds
 eas build --profile development
+
 eas build --profile qa
 
 # Local
