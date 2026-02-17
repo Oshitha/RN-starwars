@@ -1,0 +1,45 @@
+{
+    "cli": {
+        "version": ">= 3.0.0"
+    },
+    "build": {
+        "development": {
+            "developmentClient": true,
+            "distribution": "internal",
+            "env": {
+                "APP_VARIANT": "development",
+                "EXPO_PUBLIC_API_URL": "https://swapi.dev/api"
+            }
+        },
+        "qa": {
+            "distribution": "internal",
+            "env": {
+                "APP_VARIANT": "qa",
+                "EXPO_PUBLIC_API_URL": "https://swapi.dev/api"
+            }
+        },
+        "staging": {
+            "distribution": "internal",
+            "env": {
+                "APP_VARIANT": "staging",
+                "EXPO_PUBLIC_API_URL": "https://swapi.dev/api"
+            }
+        },
+        "production": {
+            "autoIncrement": true,
+            "env": {
+                "APP_VARIANT": "production",
+                "EXPO_PUBLIC_API_URL": "https://swapi.dev/api"
+            }
+        },
+        "ios-simulator": {
+            "extends": "development",
+            "ios": {
+                "simulator": true
+            }
+        }
+    },
+    "submit": {
+        "production": {}
+    }
+}
